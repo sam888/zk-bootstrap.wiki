@@ -1,5 +1,5 @@
 
-This is a fork and **code refactor** of ZK bootstrap theme demo from [here](https://github.com/zkoss-demo/zk-bootstrap) to play around using bootstrap in ZK.
+This is a fork of ZK bootstrap theme demo from [here](https://github.com/zkoss-demo/zk-bootstrap) for me to play around with using Bootstrap theme in ZK.
 
 The following issues are fixed:
 * pom.xml  
@@ -14,6 +14,7 @@ The following issues are fixed:
 
 
 ***
+
 
 Using bootstrap with ZK sounds exciting till I found out it requires the use of maven plugin zkmax which is actually not free and is part of ZK EE(Commercial licence required). See https://www.zkoss.org/whyzk/Features. So if you may want to look else where if wanting to build an Open Source project using ZK-Bootstrap theme....
 
