@@ -1,5 +1,5 @@
 
-This is a fork of ZK bootstrap theme demo from [here](https://github.com/zkoss-demo/zk-bootstrap) for me to play around with using Bootstrap theme in ZK.
+This is a fork of ZK bootstrap theme demo from [here](https://github.com/zkoss-demo/zk-bootstrap) for me to play around with using Bootstrap theme in ZK. [This is](https://www.zkoss.org/zk-bootstrap/) what the demo looks like when running.
 
 The following issues are fixed:
 * pom.xml  
